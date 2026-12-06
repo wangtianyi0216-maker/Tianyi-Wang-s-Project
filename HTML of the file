@@ -2,28 +2,33 @@
 <html>
 <head>
   <title>Computer Science Hub</title>
+  <style>
+    body {aspect-ratio:16/9}
+  </style>
 </head>
 <body>
 
   <header>
-    <button>Home</button>
-    <button>Search</button>
+    <button>Home </button>
+    <button>Search </button>
     <nav>
-      <button>Resources</button>
-      <button>Dashboard</button>
-      <button>Practice</button>
-      <button>Cheat Sheet</button>
+      <button>Resources </button>
+      <button>Dashboard </button>
+      <button>Practice </button>
+      <button>Cheat Sheet </button>
     </nav>
   </header>
 
   <main>
     <section>
-      <h1>Welcome to the Computer Science Hub</h1>
-      <p>A place for you to learn, practice and ace your next exam.</p>
-      <h2>&lt;/&gt;</h2>
+      <h1>Welcome to the Computer Science Hub </h1>
+      <p>A place for you to learn, practice and ace your next exam. </p>
+      <h2>&lt/&gt </h2>
     </section>
 
-    <aside>
+    <img src = "https://levelup.gitconnected.com/5-things-that-are-hard-to-grasp-when-you-start-programming-1dc191c970c6">
+
+    <div>
       <article>
         <h4>XX Days Remaining</h4>
         <h2>Days Until IGCSE Exam</h2>
@@ -46,7 +51,7 @@
         <button>Select your course...</button>
         <button>Settings</button>
       </div>
-    </aside>
+    </div>
   </main>
 
   <footer>
