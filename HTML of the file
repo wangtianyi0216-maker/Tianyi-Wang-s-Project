@@ -1,92 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Computer Science Hub</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: sans-serif; }
-    header, footer { display: flex; justify-content: space-between; align-items: center; padding: 1rem; border-bottom: 1px solid; }
-    footer { border-top: 1px solid; border-bottom: none; justify-content: space-around; text-align: center; }
-    nav { display: flex; gap: 0.5rem; }
-    main { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; padding: 1rem; }
-    section, article { border: 1px solid; padding: 1rem; margin-bottom: 1rem; }
-    .welcome { display: flex; justify-content: space-between; align-items: center; }
-    .meta, .progress-label { display: flex; justify-content: space-between; font-size: 0.9rem; }
-    progress { width: 100%; }
-    .controls { display: flex; gap: 0.5rem; }
-    .controls select { flex: 1; padding: 0.5rem; }
-  </style>
 </head>
 <body>
 
   <header>
-    <div>
-      <button type="button" aria-label="Home">Home</button>
-      <button type="button" aria-label="Search">Search</button>
-    </div>
+    <button>Home</button>
+    <button>Search</button>
     <nav>
-      <a href="#resources">Resources</a>
-      <a href="#dashboard">Dashboard</a>
-      <a href="#practice">Practice</a>
-      <a href="#cheat-sheet">Cheat Sheet</a>
+      <button>Resources</button>
+      <button>Dashboard</button>
+      <button>Practice</button>
+      <button>Cheat Sheet</button>
     </nav>
   </header>
 
   <main>
-    <div>
-      <section class="welcome">
-        <div>
-          <h1>Welcome to the Computer Science Hub</h1>
-          <p>A place for you to learn, practice and ace your next exam.</p>
-        </div>
-        <div>&lt;/&gt;</div>
-      </section>
-    </div>
+    <section>
+      <h1>Welcome to the Computer Science Hub</h1>
+      <p>A place for you to learn, practice and ace your next exam.</p>
+      <h2>&lt;/&gt;</h2>
+    </section>
 
     <aside>
       <article>
-        <div class="meta"><span></span><span>XX Days Remaining</span></div>
+        <h4>XX Days Remaining</h4>
         <h2>Days Until IGCSE Exam</h2>
-        <div class="progress-label"><span>Progress on this course</span><span>XX%</span></div>
-        <progress value="60" max="100">XX%</progress>
+        <p>Progress on this course XX%</p>
       </article>
 
       <article>
-        <div class="meta"><span></span><span>XX Days Remaining</span></div>
+        <h4>XX Days Remaining</h4>
         <h2>Days Until IAS/IAL Exam</h2>
-        <div class="progress-label"><span>Progress on this course</span><span>XX%</span></div>
-        <progress value="60" max="100">XX%</progress>
+        <p>Progress on this course XX%</p>
       </article>
 
       <article>
-        <div class="meta"><span></span><span>XX Days Remaining</span></div>
+        <h4>XX Days Remaining</h4>
         <h2>Days Until AP Exam</h2>
-        <div class="progress-label"><span>Progress on this course</span><span>XX%</span></div>
-        <progress value="60" max="100">XX%</progress>
+        <p>Progress on this course XX%</p>
       </article>
 
-      <div class="controls">
-        <select aria-label="Select your course">
-          <option selected disabled>Select your course...</option>
-          <option value="igcse">IGCSE Computer Science</option>
-          <option value="ial">IAS/IAL Computer Science</option>
-          <option value="ap">AP Computer Science</option>
-        </select>
-        <button type="button" aria-label="Settings">Settings</button>
+      <div>
+        <button>Select your course...</button>
+        <button>Settings</button>
       </div>
     </aside>
   </main>
 
   <footer>
-    <a href="#about">About</a>
+    <button>About</button>
     <div>
-      <strong>Contact Email</strong><br>
-      <a href="mailto:wangtianyi0216@gmail.com">wangtianyi0216@gmail.com</a>
+      <h3>Contact Email</h3>
+      <p>wangtianyi0216@gmail.com</p>
     </div>
-    <a href="#credits">Credits</a>
-    <a href="#privacy">Privacy</a>
+    <button>Credits</button>
+    <button>Privacy</button>
   </footer>
 
 </body>
