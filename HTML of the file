@@ -26,7 +26,7 @@
       <h2>&lt/&gt </h2>
     </section>
 
-    <img src = "https://levelup.gitconnected.com/5-things-that-are-hard-to-grasp-when-you-start-programming-1dc191c970c6">
+    <img src = "https://miro.medium.com/v2/resize:fit:1100/format:webp/0*lPCw4WxmuDmUwf5O">
 
     <div>
       <article>
@@ -52,6 +52,21 @@
         <button>Settings</button>
       </div>
     </div>
+
+    <div class = "ratio">
+      <details id="ratio-menu">
+        <summary>Aspect Ratio</summary>
+        <nav>
+         <ul>
+           <li><a href = "#" data-ratio="9/16"> 9:16 </a></li>
+            <li><a href = "#" data-ratio="16/9"> 16:9 </a></li>
+           <li><a href = "#" data-ratio="4/3"> 4:3 </a></li>
+            <li><a href = "#" data-ratio="2/1"> 2:1 </a></li>
+         </ul>
+        </nav>
+      </details>
+    </div>
+
   </main>
 
   <footer>
@@ -64,5 +79,28 @@
     <button>Privacy</button>
   </footer>
 
+  <script>
+    const menu = document.getElementById('ratio-menu');
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        document.body.style.aspectRatio = link.dataset.ratio;
+        menu.removeAttribute('open');
+      });
+    });
+  </script>
+
 </body>
 </html>
+
+
+body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC4;
+}
+
+div {
+  aspect-ratio: 3/2;
+}
