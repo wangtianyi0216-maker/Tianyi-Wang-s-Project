@@ -1,0 +1,10 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC4;
+}
+
+div {
+  aspect-ratio: 3/2;
+}
