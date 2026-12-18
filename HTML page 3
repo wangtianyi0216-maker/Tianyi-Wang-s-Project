@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Science Hub</title>
+  <style>
+    body {aspect-ratio:16/9}
+  </style>
+</head>
+<body>
+
+  <header>
+    <button onclick="location.href='index.html'">Home </button>
+    <button>Search </button>
+    <nav>
+      <button onclick="location.href='Resources.html'">Resources </button>
+      <button onclick="location.href='Dashboard.html'">Dashboard </button>
+      <button onclick="location.href='Practice.html'">Practice </button>
+      <button onclick="location.href='CheatSheet.html'">Cheat Sheet </button>
+    </nav>
+  </header>
+
+<main>
+  <section>
+    <h2>Select a Course To Begin Your Journey</h2>
+    <p>You can launch 3 different curriculums at once and learn them independent of eachother.</p>
+
+    <h2>Course Actice: X / 3 </h2>
+    <h2>Relative Progress: XX% </h2>
+    <h2>Time Allocated: X Days X Hours X Minutes </h2>
+
+    <h4>Pearson Edexcel</h4>
+    <h3>IGCSE Computer Science</h3>
+    <p>Learn simple theories, principles, algorithms, hardware and coding</p>
+    <p>Progress XX%</p>
+    <p>XX Days Remaining</p>
+    <button>Launch Course -> </button>
+
+    
+    <h4>Pearson Edexcel</h4>
+    <h3>IAS / IAl Science</h3>
+    <p>Learn Advanced Data Structures and System Architecture</p>
+    <p>Progress XX%</p>
+    <p>XX Days Remaining</p>
+    <button>Launch Course -> </button>
+
+    
+    <h4>Pearson Edexcel</h4>
+    <h3>IGCSE Computer Science</h3>
+    <p>Learn JavaScript Programming and Space Time Complexity</p>
+    <p>Progress XX%</p>
+    <p>XX Days Remaining</p>
+    <button>Launch Course -> </button>
+
+  </section>
+</main>
