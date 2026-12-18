@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Science Hub</title>
+  <style>
+    body {aspect-ratio:16/9}
+  </style>
+</head>
+<body>
+
+  <header>
+    <button onclick="location.href='index.html'">Home </button>
+    <button>Search </button>
+    <nav>
+      <button onclick="location.href='Resources.html'">Resources </button>
+      <button onclick="location.href='Dashboard.html'">Dashboard </button>
+      <button onclick="location.href='Practice.html'">Practice </button>
+      <button onclick="location.href='CheatSheet.html'">Cheat Sheet </button>
+    </nav>
+  </header>
+
+
+    <div>
+      <article>
+        <h4>Pearson Edexcel</h4>
+        <h2>IGCSE Computer Science</h2>
+        <p>Textbook -> </p>
+        <p>Past Paper -> </p>
+        <p>Syllabus -> </p>
+      </article>
+
+
+      <article>
+              <h4>Pearson Edexcel</h4>
+              <h2>IAS / IAL Computer Science</h2>
+              <p>Textbook -> </p>
+              <p>Past Paper -> </p>
+              <p>Syllabus -> </p>
+      </article>
+
+
+      <article>
+              <h4>AP</h4>
+              <h2>AP Computer Science A</h2>
+              <p>Textbook -> </p>
+              <p>Past Paper -> </p>
+              <p>Syllabus -> </p>
+      </article>
+
+    <h4>P.S. All external resources are by offical exam boards and is not owned or produced by this website</h4>
+
+  </main>
+
+  <footer>
+    <button>About</button>
+    <div>
+      <h3>Contact Email</h3>
+      <p>wangtianyi0216@gmail.com</p>
+    </div>
+    <button>Credits</button>
+    <button>Privacy</button>
+  </footer>
