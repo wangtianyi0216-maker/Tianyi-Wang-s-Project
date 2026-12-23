@@ -9,15 +9,16 @@
 <body>
 
   <header>
-    <button>Home </button>
+    <button onclick="location.href='index.html'">Home </button>
     <button>Search </button>
     <nav>
-      <button>Resources </button>
-      <button>Dashboard </button>
-      <button>Practice </button>
-      <button>Cheat Sheet </button>
+      <button onclick="location.href='Resources.html'">Resources </button>
+      <button onclick="location.href='Dashboard.html'">Dashboard </button>
+      <button onclick="location.href='Practice.html'">Practice </button>
+      <button onclick="location.href='CheatSheet.html'">Cheat Sheet </button>
     </nav>
   </header>
+
 
   <main>
     <section>
