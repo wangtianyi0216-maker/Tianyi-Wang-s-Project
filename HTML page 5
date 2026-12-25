@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Science Hub</title>
+  <style>
+    body {aspect-ratio:16/9}
+  </style>
+</head>
+<body>
+
+  <header>
+    <button onclick="location.href='index.html'">Home </button>
+    <button>Search </button>
+    <nav>
+      <button onclick="location.href='Resources.html'">Resources </button>
+      <button onclick="location.href='Dashboard.html'">Dashboard </button>
+      <button onclick="location.href='Practice.html'">Practice </button>
+      <button onclick="location.href='CheatSheet.html'">Cheat Sheet </button>
+    </nav>
+  </header>
+
+  <main>
+<h2>Computer Science Cheat Sheet</h2>
+<h4>Quickly Learn and remember functions and equations</h4>
+
+<table>
+  <tr>
+    <th>Data types</th>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Function</td>
+    <td>Explanation</td>
+    <td>Example</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+    <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+  </main>
+
+
+  <footer>
+    <button>About</button>
+    <div>
+      <h3>Contact Email</h3>
+      <p>wangtianyi0216@gmail.com</p>
+    </div>
+    <button>Credits</button>
+    <button>Privacy</button>
+  </footer>
