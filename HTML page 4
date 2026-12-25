@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Science Hub</title>
+  <style>
+    body {aspect-ratio:16/9}
+  </style>
+</head>
+<body>
+
+  <header>
+    <button onclick="location.href='index.html'">Home </button>
+    <button>Search </button>
+    <nav>
+      <button onclick="location.href='Resources.html'">Resources </button>
+      <button onclick="location.href='Dashboard.html'">Dashboard </button>
+      <button onclick="location.href='Practice.html'">Practice </button>
+      <button onclick="location.href='CheatSheet.html'">Cheat Sheet </button>
+    </nav>
+  </header>
+
+  <main>
+    <div>
+      <h2>Theory Practice</h2>
+      <h4>Question of the day</h4>
+      <p>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX</p>
+      <button>Show Answer</button><br>
+      <p> </p>
+      <button style="font-size = 199px;">Begin Practice</button></button>
+      <br>
+    <div>
+      <h2>Python Practice</h2>
+      <h4>Question of the day</h4>
+      <p>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX</p>
+      <button>Show Answer</button><br>
+      <p> </p>
+      <button style="font-size = 199px;">Begin Practice</button></button>
+      <br>
+    </div>    
+    <div>
+      <h2>JavaScript Practice</h2>
+      <h4>Question of the day</h4>
+      <p>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX<br>XXXXXXXXXXXXXXXXXXXX</p>
+      <button>Show Answer</button><br>
+      <p> </p>
+      <button style="font-size = 199px;">Begin Practice</button></button>
+      <br>
+
+
+  </main>
+
+  <footer>
+    <button>About</button>
+    <div>
+      <h3>Contact Email</h3>
+      <p>wangtianyi0216@gmail.com</p>
+    </div>
+    <button>Credits</button>
+    <button>Privacy</button>
+  </footer>
